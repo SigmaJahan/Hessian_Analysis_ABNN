@@ -1,0 +1,9 @@
+Model,Layer,Grad Norm
+HAN,Word Attention,1.25
+HAN,Sentence Attention,0.066
+3D-CNN,Spatial Attention,0.12
+3D-CNN,Temporal Attention,0.08
+3D-CNN,Cross Attention,0.95
+DistilBERT,Query Projection,0.85
+DistilBERT,Key Projection,0.2289
+DistilBERT,Output Projection,0.6658

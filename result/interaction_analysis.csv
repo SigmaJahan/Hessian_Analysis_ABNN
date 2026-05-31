@@ -1,0 +1,7 @@
+Model,Component A,Component B,Off-Diagonal Hessian
+HAN,Word Unit 1,Word Unit 2,0.14
+HAN,Word Unit 1,Sentence Unit 1,-0.51
+HAN,Word Unit 1,Sentence Unit 2,-0.09
+HAN,Word Unit 2,Sentence Unit 1,-0.68
+HAN,Word Unit 2,Sentence Unit 2,0.04
+HAN,Sentence Unit 1,Sentence Unit 2,0.08
