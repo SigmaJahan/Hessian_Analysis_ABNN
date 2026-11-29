@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Jahan"
     given-names: "Sigma"
-repository-code: "https://github.com/SigmaJahan/Hessian_Analysis_ABNN"
+repository-code: "https://github.com/SigmaJahan/hessian-attention-fault-diagnosis"
 license: MIT
 preferred-citation:
   type: conference-paper
