@@ -86,6 +86,12 @@ pip install -r requirements.txt
   cross-component coupling, showing how a perturbation in one attention component
   can cascade into another.
 
+<p align="center">
+  <img src="figures/loss-sensitivity.png" alt="Loss change against perturbation magnitude for the attention layers of HAN, 3D-CNN and DistilBERT">
+  <br>
+  <em>Loss sensitivity to parameter perturbations in each attention layer of HAN, 3D-CNN and DistilBERT.</em>
+</p>
+
 ## Citation
 
 ```bibtex
