@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Hessian-Based Insights for Fault Diagnosis in Attention-Based Models (replication package)"
+type: software
+authors:
+  - family-names: "Jahan"
+    given-names: "Sigma"
+repository-code: "https://github.com/SigmaJahan/hessian-attention-fault-diagnosis"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Can Hessian-Based Insights Support Fault Diagnosis in Attention-based Models?"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+    - family-names: "Rahman"
+      given-names: "Mohammad Masudur"
+  collection-title: "Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion)"
+  start: 676
+  end: 680
+  year: 2025
+  doi: "10.1145/3696630.3728522"

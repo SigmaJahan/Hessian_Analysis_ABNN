@@ -85,3 +85,20 @@ pip install -r requirements.txt
 - **RQ2 (fault propagation).** Off-diagonal Hessian elements quantify
   cross-component coupling, showing how a perturbation in one attention component
   can cascade into another.
+
+## Citation
+
+```bibtex
+@inproceedings{jahan2025hessian,
+  author    = {Jahan, Sigma and Rahman, Mohammad Masudur},
+  title     = {Can Hessian-Based Insights Support Fault Diagnosis in Attention-based Models?},
+  booktitle = {Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion)},
+  pages     = {676--680},
+  year      = {2025},
+  doi       = {10.1145/3696630.3728522}
+}
+```
+
+## License
+
+MIT (see [LICENSE](LICENSE)).
